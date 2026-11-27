@@ -1,42 +1,7 @@
-//import logo from './logo.svg';
-import './App.css';
-//import Header from './Header';
-import ObjExample from './ObjExample';
-//import Project from './Project';
-//import Task from './Task';
-//import Accordian from './Accordian.js';
-import ModelBox from './ModelBox.js';
-//import Objectdemo from './Objectdemo.js';
-// import Project from './Project.js';
 
-import Test from './Test.js'
-import ErrorHandle from './ErrorHandle.js';
-import TaskManager from './TaskManger.js';
-import Product from './Product.js';
-// import Home from './Home.js';
-import { BrowserRouter,Routes,Route,Link}from 'react-router-dom';
-import Admission from './Admission.js';
-import Grtdata from './Grtdata.js';
-import Accordian from "./Tasknew/Accordian_Task.js";
-import Home from "./Tasknew/Home_Task.js";
-import About from "./Tasknew/About_Task.js";
-import Skills from "./Tasknew/Skills_task.js";
-import Project from "./Tasknew/Project_Task.js";
-import Contact from "./Tasknew/Contact.js";
-import Login from "./Tasknew/Login_Task.js";
-import Work from "./Work.js";
-// import ReactDOM from 'react-dom/client';
-import Pro from './Pro.js';
-import LoginCard from './LoginCard';
-import Card from './Card';
-import ProjectFooter from './ProjectFooter';
-import Exam from './Exam.js';
-import Parent from './Parent.js';
-import EmployeePage from "./EmployeePage";
+
 import { useEffect, useState } from "react";
-import axios from "axios";
-import Dashboard from "./Dashboard.js";
-import StudentList from './StudentList.js';
+
 
 import TextField from '@mui/material/TextField';
 import Button from '@mui/material/Button';
